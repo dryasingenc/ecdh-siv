@@ -1,0 +1,12 @@
+512x512x3    ECDH-SIV (this work)   setup     1.96 ms  bulk      0.70 ms     296.3 MB/s  +135 B
+512x512x3    Zhang-Wang 2018        setup     2.94 ms  bulk     11.20 ms      55.6 MB/s  +254 B
+512x512x3    Dawahdeh 2018          setup     4.66 ms  bulk      0.87 ms     142.2 MB/s  +0 B
+512x512x3    He 2025                setup     1.86 ms  bulk    870.59 ms       0.9 MB/s  +9421 B
+1024x1024x3  ECDH-SIV (this work)   setup     2.02 ms  bulk      3.54 ms     565.1 MB/s  +135 B
+1024x1024x3  Zhang-Wang 2018        setup     5.72 ms  bulk     45.02 ms      62.0 MB/s  +245 B
+1024x1024x3  Dawahdeh 2018          setup     4.66 ms  bulk      3.52 ms     384.3 MB/s  +0 B
+1024x1024x3  He 2025                setup     4.82 ms  bulk   3418.57 ms       0.9 MB/s  +18639 B
+2048x2048x3  ECDH-SIV (this work)   setup     2.14 ms  bulk     16.19 ms     686.6 MB/s  +135 B
+2048x2048x3  Zhang-Wang 2018        setup    13.92 ms  bulk    203.72 ms      57.8 MB/s  +209 B
+2048x2048x3  Dawahdeh 2018          setup     4.82 ms  bulk     14.04 ms     667.1 MB/s  +0 B
+2048x2048x3  He 2025                setup    19.30 ms  bulk  13669.82 ms       0.9 MB/s  +37071 B

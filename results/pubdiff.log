@@ -1,0 +1,4 @@
+Gao 2021     +1: NPCR 99.4593 UACI 33.5240 Wu 3/18/3 | bit flip only one plane 20/20, NPCR 42.85 | mask-indep 20/20 | affine 20/20
+Li 2024      +1: NPCR 44.4748 UACI 22.3056 Wu 0/0/0 | bit flip only one plane 20/20, NPCR 44.47 | mask-indep 20/20 | affine 20/20
+Haider 2025  +1: NPCR 0.0015 UACI 0.0000 Wu 0/0/0 | bit flip only one plane 20/20, NPCR 0.00 | mask-indep 20/20 | affine 20/20
+exact mean NPCR of a bit flip over all positions: {'Gao 2021': 41.694989, 'Li 2024': 50.000763, 'Haider 2025': 0.00152587890625}

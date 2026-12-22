@@ -1,0 +1,6 @@
+on aes-256-gcm 14206771.20
+on chacha20 6580084.74
+on sha256 1853853.72
+alloff aes-256-gcm 110436.35
+alloff chacha20 747388.93
+alloff sha256 432990.42

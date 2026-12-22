@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article and this repository."
+title: "ECDH-SIV/3: misuse-resistant elliptic-curve image encryption (code, test vectors and experiments)"
+authors:
+  - family-names: "Genç"
+    given-names: "Yasin"
+    orcid: "https://orcid.org/0000-0003-2271-9668"
+    affiliation: "Department of Electrical and Electronics Engineering, Gazi University"
+version: "1.0"
+date-released: "2026-12-22"
+license: MIT

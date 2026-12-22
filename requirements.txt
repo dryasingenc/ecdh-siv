@@ -1,0 +1,8 @@
+cryptography==50.0.1
+numpy==2.5.3
+scipy==1.18.1
+opencv-python-headless==5.0.0
+matplotlib==3.11.2
+scikit-image==0.26.0
+pydicom==3.0.2
+pydicom-data

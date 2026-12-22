@@ -1,0 +1,246 @@
+{
+ "urandom": {
+  "Frequency (monobit)": {
+   "sequences": 300,
+   "statistics": 1,
+   "min_pass": 298,
+   "min_PT": 0.7129609059482676,
+   "threshold": 291,
+   "passed": true
+  },
+  "Block frequency": {
+   "sequences": 300,
+   "statistics": 1,
+   "min_pass": 297,
+   "min_PT": 0.8400805888598242,
+   "threshold": 291,
+   "passed": true
+  },
+  "Cumulative sums": {
+   "sequences": 300,
+   "statistics": 2,
+   "min_pass": 298,
+   "min_PT": 0.4749856866480098,
+   "threshold": 291,
+   "passed": true
+  },
+  "Runs": {
+   "sequences": 300,
+   "statistics": 1,
+   "min_pass": 297,
+   "min_PT": 0.664860735926295,
+   "threshold": 291,
+   "passed": true
+  },
+  "Longest run of ones": {
+   "sequences": 300,
+   "statistics": 1,
+   "min_pass": 289,
+   "min_PT": 0.16564613500075548,
+   "threshold": 291,
+   "passed": false
+  },
+  "Binary matrix rank": {
+   "sequences": 300,
+   "statistics": 1,
+   "min_pass": 297,
+   "min_PT": 0.6301784543581156,
+   "threshold": 291,
+   "passed": true
+  },
+  "Discrete Fourier transform": {
+   "sequences": 300,
+   "statistics": 1,
+   "min_pass": 295,
+   "min_PT": 0.48141611426195285,
+   "threshold": 291,
+   "passed": true
+  },
+  "Non-overlapping template": {
+   "sequences": 300,
+   "statistics": 148,
+   "min_pass": 291,
+   "min_PT": 0.00826627590014916,
+   "threshold": 291,
+   "passed": true
+  },
+  "Overlapping template": {
+   "sequences": 300,
+   "statistics": 1,
+   "min_pass": 296,
+   "min_PT": 0.6855786049967055,
+   "threshold": 291,
+   "passed": true
+  },
+  "Maurer universal": {
+   "sequences": 300,
+   "statistics": 1,
+   "min_pass": 294,
+   "min_PT": 0.6579333062136288,
+   "threshold": 291,
+   "passed": true
+  },
+  "Approximate entropy": {
+   "sequences": 300,
+   "statistics": 1,
+   "min_pass": 300,
+   "min_PT": 0.3504852123233613,
+   "threshold": 291,
+   "passed": true
+  },
+  "Random excursions": {
+   "sequences": 182,
+   "statistics": 8,
+   "min_pass": 179,
+   "min_PT": 0.14596100631168585,
+   "threshold": 176,
+   "passed": true
+  },
+  "Random excursions variant": {
+   "sequences": 182,
+   "statistics": 18,
+   "min_pass": 177,
+   "min_PT": 0.12871853199600947,
+   "threshold": 176,
+   "passed": true
+  },
+  "Serial": {
+   "sequences": 300,
+   "statistics": 2,
+   "min_pass": 294,
+   "min_PT": 0.9240759301265984,
+   "threshold": 291,
+   "passed": true
+  },
+  "Linear complexity": {
+   "sequences": 300,
+   "statistics": 1,
+   "min_pass": 297,
+   "min_PT": 0.6855786049967054,
+   "threshold": 291,
+   "passed": true
+  }
+ },
+ "biased": {
+  "Frequency (monobit)": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 8,
+   "min_PT": 1.140889941522009e-183,
+   "threshold": 96,
+   "passed": false
+  },
+  "Block frequency": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 99,
+   "min_PT": 0.13728235312658446,
+   "threshold": 96,
+   "passed": true
+  },
+  "Cumulative sums": {
+   "sequences": 100,
+   "statistics": 2,
+   "min_pass": 8,
+   "min_PT": 1.140889941522009e-183,
+   "threshold": 96,
+   "passed": false
+  },
+  "Runs": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 49,
+   "min_PT": 4.5400848920726045e-46,
+   "threshold": 96,
+   "passed": false
+  },
+  "Longest run of ones": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 97,
+   "min_PT": 0.11538658258886127,
+   "threshold": 96,
+   "passed": true
+  },
+  "Binary matrix rank": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 98,
+   "min_PT": 0.7197465748240341,
+   "threshold": 96,
+   "passed": true
+  },
+  "Discrete Fourier transform": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 100,
+   "min_PT": 0.7981390623953614,
+   "threshold": 96,
+   "passed": true
+  },
+  "Non-overlapping template": {
+   "sequences": 100,
+   "statistics": 148,
+   "min_pass": 95,
+   "min_PT": 6.462198455770604e-05,
+   "threshold": 96,
+   "passed": false
+  },
+  "Overlapping template": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 100,
+   "min_PT": 0.40119928658025733,
+   "threshold": 96,
+   "passed": true
+  },
+  "Maurer universal": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 99,
+   "min_PT": 0.7399182920946539,
+   "threshold": 96,
+   "passed": true
+  },
+  "Approximate entropy": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 99,
+   "min_PT": 0.3345381516340061,
+   "threshold": 96,
+   "passed": true
+  },
+  "Random excursions": {
+   "sequences": 15,
+   "statistics": 8,
+   "min_pass": 15,
+   "min_PT": 0.09093597657980504,
+   "threshold": 13,
+   "passed": true
+  },
+  "Random excursions variant": {
+   "sequences": 15,
+   "statistics": 18,
+   "min_pass": 15,
+   "min_PT": 0.06023867121869818,
+   "threshold": 13,
+   "passed": true
+  },
+  "Serial": {
+   "sequences": 100,
+   "statistics": 2,
+   "min_pass": 99,
+   "min_PT": 0.6786857852960747,
+   "threshold": 96,
+   "passed": true
+  },
+  "Linear complexity": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 99,
+   "min_PT": 0.6579333062136289,
+   "threshold": 96,
+   "passed": true
+  }
+ }
+}

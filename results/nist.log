@@ -1,0 +1,16 @@
+/usr/local/lib/python3.13/site-packages/nistrng/sp800_22r1a/test_cumulative_sums.py:55: RuntimeWarning: overflow encountered in scalar absolute
+  forward_max = max(abs(forward_sum), forward_max)
+/usr/local/lib/python3.13/site-packages/nistrng/sp800_22r1a/test_cumulative_sums.py:53: RuntimeWarning: overflow encountered in scalar add
+  forward_sum += bits_copy[i]
+/usr/local/lib/python3.13/site-packages/nistrng/sp800_22r1a/test_cumulative_sums.py:56: RuntimeWarning: overflow encountered in scalar absolute
+  backward_max = max(abs(backward_sum), backward_max)
+/usr/local/lib/python3.13/site-packages/nistrng/sp800_22r1a/test_cumulative_sums.py:54: RuntimeWarning: overflow encountered in scalar add
+  backward_sum += bits_copy[bits_copy.size - 1 - i]
+/usr/local/lib/python3.13/site-packages/nistrng/sp800_22r1a/test_cumulative_sums.py:55: RuntimeWarning: overflow encountered in scalar absolute
+  forward_max = max(abs(forward_sum), forward_max)
+/usr/local/lib/python3.13/site-packages/nistrng/sp800_22r1a/test_cumulative_sums.py:53: RuntimeWarning: overflow encountered in scalar add
+  forward_sum += bits_copy[i]
+/usr/local/lib/python3.13/site-packages/nistrng/sp800_22r1a/test_cumulative_sums.py:56: RuntimeWarning: overflow encountered in scalar absolute
+  backward_max = max(abs(backward_sum), backward_max)
+/usr/local/lib/python3.13/site-packages/nistrng/sp800_22r1a/test_cumulative_sums.py:54: RuntimeWarning: overflow encountered in scalar add
+  backward_sum += bits_copy[bits_copy.size - 1 - i]

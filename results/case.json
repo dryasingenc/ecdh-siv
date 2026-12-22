@@ -1,0 +1,73 @@
+{
+ "file_bytes": 2976525,
+ "manifest_bytes": 196,
+ "sender": {
+  "rounds": 1000,
+  "mean_ms": 12.28818401000035,
+  "ci95_ms": 0.14660087446405146,
+  "median_ms": 12.11541199995736,
+  "p95_ms": 16.257427749997078
+ },
+ "receiver": {
+  "rounds": 1000,
+  "mean_ms": 11.131042190998985,
+  "ci95_ms": 0.12242782924894137,
+  "median_ms": 10.87692249998895,
+  "p95_ms": 14.857292199985746
+ },
+ "sender_ms": 12.28818401000035,
+ "receiver_ms": 11.131042190998985,
+ "envelope_bytes": 203,
+ "bit_identical": true,
+ "reject_modified_body": {
+  "rounds": 1000,
+  "mean_ms": 2.902908279000542,
+  "ci95_ms": 0.004275150532151944,
+  "median_ms": 2.9031864999922163,
+  "p95_ms": 2.994853200016223
+ },
+ "reject_modified_body_ms": 2.902908279000542,
+ "reject_forged_envelope": {
+  "rounds": 1000,
+  "mean_ms": 0.23706051399983608,
+  "ci95_ms": 0.001100998684167317,
+  "median_ms": 0.23100149999777386,
+  "p95_ms": 0.28930104998039496
+ },
+ "reject_forged_envelope_ms": 0.23706051399983608,
+ "attacks": {
+  "modified body byte": "rejected: envelope: signature",
+  "suite-1 packet signed with a trusted Ed25519 key": "rejected: envelope: signature algorithm does not match the suite",
+  "outsider packet with copied envelope": "rejected: envelope: signature",
+  "envelope signed with unknown key": "rejected: envelope: unknown sender key",
+  "first delivery": "accepted",
+  "replayed packet": "rejected: envelope: replay",
+  "packet for another laboratory": "rejected: envelope: not addressed to this receiver",
+  "field-boundary shift: plain concatenation identical": true,
+  "field-boundary shift: length-prefixed identical": false,
+  "manifest hash differs from custody log": "rejected: manifest: file hash does not match the custody log"
+ },
+ "two_hop": {
+  "hop 1 accepted by the laboratory": true,
+  "hop 2 accepted by the second organisation": true,
+  "file hash at the second organisation equals the original custody record": true,
+  "hop-1 packet forwarded unchanged to the second organisation": "rejected: envelope: unknown sender key",
+  "hop-1 packet forwarded, even if the unit's key were registered there": "rejected: envelope: not addressed to this receiver",
+  "packet signed by the acquisition unit (not registered at the second organisation)": "rejected: envelope: unknown sender key",
+  "hop-2 packet replayed": "rejected: envelope: replay"
+ },
+ "replay_store": {
+  "two concurrent receivers, same packet": [
+   "accepted",
+   "rejected: envelope: replay (concurrent)"
+  ],
+  "after restart, same packet": "rejected: envelope: replay",
+  "seq 24 then 23": [
+   "accepted",
+   "accepted"
+  ],
+  "rotated sender key, seq 1": "accepted"
+ },
+ "manifest_noncanonical": "rejected: manifest: not canonical or duplicate keys",
+ "manifest_duplicate_key": "rejected: manifest: not canonical or duplicate keys"
+}

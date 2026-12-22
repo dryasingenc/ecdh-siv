@@ -1,0 +1,9 @@
+suite=1 H=512 W=512 C=3 B=8 L=786432 rounds=1000 enc_ms=2.635 enc_ci95_ms=0.022 dec_ms=1.689 dec_ci95_ms=0.012 peak_rss_MiB=10.4 base_MiB=8.0 ok=1
+suite=1 H=1024 W=1024 C=3 B=8 L=3145728 rounds=1000 enc_ms=5.216 enc_ci95_ms=0.047 dec_ms=4.259 dec_ci95_ms=0.048 peak_rss_MiB=17.1 base_MiB=8.0 ok=1
+suite=1 H=4096 W=4096 C=3 B=8 L=50331648 rounds=1000 enc_ms=52.106 enc_ci95_ms=0.311 dec_ms=47.417 dec_ci95_ms=0.276 peak_rss_MiB=152.1 base_MiB=8.0 ok=1
+suite=1 H=8192 W=8192 C=3 B=8 L=201326592 rounds=1000 enc_ms=276.840 enc_ci95_ms=1.372 dec_ms=273.379 dec_ci95_ms=1.390 peak_rss_MiB=584.1 base_MiB=8.0 ok=1
+suite=1 H=512 W=512 C=1 B=16 L=524288 rounds=1000 enc_ms=2.390 enc_ci95_ms=0.019 dec_ms=1.453 dec_ci95_ms=0.013 peak_rss_MiB=9.6 base_MiB=7.9 ok=1
+suite=1 H=1024 W=1024 C=1 B=16 L=2097152 rounds=1000 enc_ms=3.670 enc_ci95_ms=0.033 dec_ms=2.786 dec_ci95_ms=0.021 peak_rss_MiB=14.1 base_MiB=7.9 ok=1
+suite=1 H=1955 W=1841 C=1 B=16 L=7198310 rounds=1000 enc_ms=8.043 enc_ci95_ms=0.065 dec_ms=6.980 dec_ci95_ms=0.055 peak_rss_MiB=28.7 base_MiB=8.0 ok=1
+suite=1 H=4096 W=4096 C=1 B=16 L=33554432 rounds=1000 enc_ms=30.569 enc_ci95_ms=0.173 dec_ms=29.074 dec_ci95_ms=0.149 peak_rss_MiB=104.1 base_MiB=8.0 ok=1
+suite=1 H=4096 W=4096 C=4 B=16 L=134217728 rounds=1000 enc_ms=181.976 enc_ci95_ms=0.949 dec_ms=176.349 dec_ci95_ms=0.970 peak_rss_MiB=392.1 base_MiB=7.9 ok=1

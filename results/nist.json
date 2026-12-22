@@ -1,0 +1,127 @@
+{
+ "implementation": "sp80022.py (this repository), STS 2.1.2 default parameters",
+ "sequences": 100,
+ "bits": 1000000,
+ "tests": {
+  "Frequency (monobit)": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 99,
+   "min_PT": 0.8977625971214902,
+   "threshold": 96,
+   "passed": true
+  },
+  "Block frequency": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 100,
+   "min_PT": 0.9114125268316792,
+   "threshold": 96,
+   "passed": true
+  },
+  "Cumulative sums": {
+   "sequences": 100,
+   "statistics": 2,
+   "min_pass": 99,
+   "min_PT": 0.3345381516340064,
+   "threshold": 96,
+   "passed": true
+  },
+  "Runs": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 99,
+   "min_PT": 0.5749034238644555,
+   "threshold": 96,
+   "passed": true
+  },
+  "Longest run of ones": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 99,
+   "min_PT": 0.4749856866480098,
+   "threshold": 96,
+   "passed": true
+  },
+  "Binary matrix rank": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 100,
+   "min_PT": 0.8831713784241684,
+   "threshold": 96,
+   "passed": true
+  },
+  "Discrete Fourier transform": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 99,
+   "min_PT": 0.8343082601934076,
+   "threshold": 96,
+   "passed": true
+  },
+  "Non-overlapping template": {
+   "sequences": 100,
+   "statistics": 148,
+   "min_pass": 96,
+   "min_PT": 0.0011122238446943215,
+   "threshold": 96,
+   "passed": true
+  },
+  "Overlapping template": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 98,
+   "min_PT": 0.9642949726850891,
+   "threshold": 96,
+   "passed": true
+  },
+  "Maurer universal": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 99,
+   "min_PT": 0.30412581641191044,
+   "threshold": 96,
+   "passed": true
+  },
+  "Approximate entropy": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 100,
+   "min_PT": 0.7197465748240341,
+   "threshold": 96,
+   "passed": true
+  },
+  "Random excursions": {
+   "sequences": 71,
+   "statistics": 8,
+   "min_pass": 69,
+   "min_PT": 0.06896920075182675,
+   "threshold": 67,
+   "passed": true
+  },
+  "Random excursions variant": {
+   "sequences": 71,
+   "statistics": 18,
+   "min_pass": 68,
+   "min_PT": 0.017146032034249144,
+   "threshold": 67,
+   "passed": true
+  },
+  "Serial": {
+   "sequences": 100,
+   "statistics": 2,
+   "min_pass": 99,
+   "min_PT": 0.5544204358728568,
+   "threshold": 96,
+   "passed": true
+  },
+  "Linear complexity": {
+   "sequences": 100,
+   "statistics": 1,
+   "min_pass": 97,
+   "min_PT": 0.8343082601934075,
+   "threshold": 96,
+   "passed": true
+  }
+ }
+}

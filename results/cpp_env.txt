@@ -1,0 +1,6 @@
+# environment of the C++ benchmark
+Sun Dec 20 22:42:02 UTC 2026
+x86_64
+model name	: Intel(R) Xeon(R) Processor @ 2.30GHz
+ecdh_siv3: 	libcrypto.so.4 => /opt/ossl4/lib/libcrypto.so.4 (0x00007f1c4fe00000)
+ecdh_siv3_noasm: 	libcrypto.so.4 => /opt/ossl4noasm/lib/libcrypto.so.4 (0x00007f2999800000)
